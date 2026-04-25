@@ -4,7 +4,7 @@ A full-stack meeting scheduling app inspired by Cal.com. Users can create event 
 
 ## Live Demo
 
-- **Frontend:** https://cal-clone-4qyzozs45-aru-jains-projects.vercel.app/
+- **Frontend:** https://cal-clone-iota.vercel.app/
 - **Backend API:** https://cal-clone-api-m5pe.onrender.com
 
 ---
